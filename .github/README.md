@@ -1,0 +1,22 @@
+# Paisaxe Status
+
+Availability monitoring for the Paisaxe website and API.
+
+[![Uptime checks](https://github.com/juan294/paisaxe-upptime/actions/workflows/uptime.yml/badge.svg)](https://github.com/juan294/paisaxe-upptime/actions/workflows/uptime.yml)
+
+Upptime tracks whether the Asturias travel guide and its health endpoint respond, and records their response times.
+
+<a href="https://chapa.thecreativetoken.com/u/juan294"><img src="https://chapa.thecreativetoken.com/u/juan294/badge.svg" alt="Juan González’s Chapa impact badge" width="360" /></a>
+
+## Status
+
+- [Generated uptime summary](../README.md)
+- [Website check](../history/paisaxe-main-site.yml)
+- [API health check](../history/paisaxe-api-health.yml)
+- [Incident reports](https://github.com/juan294/paisaxe-upptime/issues)
+
+Powered by [Upptime](https://upptime.js.org/).
+
+## License
+
+Upptime code is [MIT licensed](../LICENSE). Check history is covered by the [Open Database License](../history/LICENSE).
